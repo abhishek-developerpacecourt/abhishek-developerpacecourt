@@ -1,21 +1,31 @@
 # Hi 👋 I'm Abhishek Singh
 
-### Software Developer | Full-Stack & App Development | Agentic AI 🤖
+### Full-Stack Developer | Web & App Development | Agentic AI & Automation 🤖
 
-Building **real-world web & mobile applications** with modern technologies.
+Full-Stack Developer passionate about building **scalable web, mobile, AI-powered, and automation-driven applications** with modern technologies and intuitive user experiences.
 
-💻 React.js • Node.js • Python • JavaScript
-📱 App Development • Flutter
-🤖 Agentic AI • LLMs • AI-powered Applications
-🗄️ SQL • MongoDB • REST APIs
+💼 **Software Developer @ Pacecourt**
+⚛️ **React.js • Next.js • Node.js • JavaScript**
+📱 **Flutter • Dart • Android Development • Firebase**
+🐍 **Python • FastAPI • Flask • REST APIs**
+🤖 **Agentic AI • GenAI • AI Automation • Chatbots**
+🗄️ **MongoDB • MySQL • Firebase Firestore**
 
-### 🚀 Featured Work
+### 🚀 What I Build
 
-* 📊 **Sales Dashboard** — React.js, TypeScript
-* 📰 **SportScape Magazine** — React.js, REST APIs
-* 🌱 **PlantPedia** — TensorFlow, React.js
-* 🚗 **Driver Drowsiness Detection** — Python, OpenCV
+* 🌐 Scalable Full-Stack Web Applications
+* 📱 Cross-Platform & Android Applications
+* 🤖 AI-Powered Automation & Agentic Workflows
+* 🔄 Content Automation & Publishing Platforms
+* 🔌 REST APIs & Backend Systems
+* 🎨 Modern, Responsive & High-Performance UI/UX
 
-### 📫 Let's Connect
+### 📱 Mobile Development
+
+**Flutter • Dart • Firebase • Android**
+
+📲 **2 Applications Published on Google Play Store**
+
+### 📫 Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/abhishek-singh-b5a504228/) • [Portfolio](https://abhishek-thakur.vercel.app/) • [Email](mailto:abhishekthakur2265@gmail.com)
